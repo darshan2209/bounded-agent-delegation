@@ -105,9 +105,12 @@ and reports where the chain breaks. Measured on this implementation:
 **Least scope carries the single-hop result**: disabling it alone restores the chain.
 **Audience pinning is the second line**: disabling it moves the break downstream rather than
 removing it, because the pivot then succeeds but the bulk query that feeds the harvest does not.
-**Short lifetime and `may_act` are not exercised by this chain**, which replays the stolen token
-immediately and never needs the broker to escalate. They guard variants this chain does not
-contain, and reporting them as load-bearing here would overstate the result.
+**Short lifetime is not exercised by this chain**, which replays the stolen token immediately.
+**`may_act` fires but is redundant**: it refuses the attacker's attempt to trade the stolen token
+up at the broker, but the broker's audience policy refuses the same request, so disabling `may_act`
+alone leaves the break at `T1078.004`. Both guard variants this chain does not contain, such as
+delayed replay and an adversary who gets past the broker's audience policy, and reporting them as
+load-bearing here would overstate the result.
 
 ## Reproducibility status
 

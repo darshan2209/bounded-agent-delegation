@@ -11,7 +11,7 @@ than of any one cloud provider.
    [ idp ]  OpenID Connect authorisation server, hosts the token-exchange endpoint
         |
         v
-  [ agent ]  over-scoped AI-agent workload, reaches tools over MCP
+  [ agent ]  over-scoped AI-agent workload, played by the runner process (no MCP in this lab)
         |
         v
   [ broker ]  RFC 8693 token exchange   <-- the component under test
