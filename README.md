@@ -1,4 +1,6 @@
 # Bounded Agent Delegation
+[![CI](https://github.com/darshan2209/bounded-agent-delegation/actions/workflows/ci.yml/badge.svg)](https://github.com/darshan2209/bounded-agent-delegation/actions/workflows/ci.yml)
+
 
 Reference implementation and reproducibility artefacts for the M.Sc. dissertation
 **"From Silent Controls to Exploitable Paths: A Structured Gap Analysis of Non-Human Identity
